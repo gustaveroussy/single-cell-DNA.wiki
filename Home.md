@@ -37,8 +37,16 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 
 # Configuration
 ***
-
+## 1. steps: choose the steps to run
 | name | description | example | default value |
 | --- | --- | --- | --- |
-| Steps | steps to run | [Aligment,preprocessing,SNV_CNV,ALL,phylogeny] | NA |
-| Tmp | temporary directory | /tmp | NA
+| steps | steps to run | [Aligment,preprocessing,SNV_CNV,ALL,phylogeny] | NA |
+| tmp | temporary directory | /tmp | NA |
+| sample | sample(s) to run | [sample_1,sample_2] | NA |
+
+
+## 2.Alignment: create yaml file & launch tapestri pipeline
+| name | description | example | default value |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
