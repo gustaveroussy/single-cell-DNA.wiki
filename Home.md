@@ -40,5 +40,5 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 
 | name | description | example | default value |
 | --- | --- | --- | --- |
-| Steps | steps to run | [Aligment,preprocessing,SNV_CNV,ALL,phylogeny] | None |
-| --- | --- | --- | --- |
+| Steps | steps to run | [Aligment,preprocessing,SNV_CNV,ALL,phylogeny] | NA |
+| Tmp | temporary directory | /tmp | NA
