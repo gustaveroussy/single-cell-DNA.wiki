@@ -50,7 +50,7 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | panel_protein_path | path of the reference fasta for protein | "/mnt//beegfs/pipelines/single-cell_dna/tapestri_database/v2/panels/protein" | "/mnt//beegfs/pipelines/single-cell_dna/tapestri_database/v2/panels/protein" |
 
 
-## 2.Alignment: create yaml file & launch tapestri pipeline
+## 2.filtering: remove bad quality variants & preprocess your data
 | name | description | example | default value |
 | --- | --- | --- | --- |
 |  |  |  |  |
