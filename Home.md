@@ -38,7 +38,7 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 # Configuration
 ***
 
-| name | description | example |default value |
-| -------- | ------- || -------- | ------- |
+| name | description | example | default value |
+| --- | --- | --- | --- |
 | Steps | steps to run | [Aligment,preprocessing,SNV_CNV,ALL,phylogeny] | None |
-| -------- | ------- || -------- | ------- |
+| --- | --- | --- | --- |
