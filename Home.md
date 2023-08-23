@@ -20,7 +20,7 @@ Perform single-cell DNA-seq analysis from FastQ files to figures file for missio
 ***
 ## Usage on Flamingo, the GR's computing cluster
 
-:heavy_exclamation_mark: For those whom've already used the single-cell RNA-seq pipeline it is identical
+:heavy_exclamation_mark: if you already used the single-cell RNA-seq pipeline it is identical
 
 * make the parameters file according to your needs (see below how to configure the parameter file)
 * indicate the path to this file in the path_to_configfile variable
@@ -38,3 +38,6 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 # Configuration
 ***
 
+|name|description|example|default value|
+|----||----|----|----|----|----|----|
+|Steps|steps to run|[Aligment,preprocessing,SNV_CNV,ALL,phylogeny]|None|
