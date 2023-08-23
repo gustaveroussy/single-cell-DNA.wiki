@@ -26,15 +26,14 @@ Perform single-cell DNA-seq analysis from FastQ files to figures file for missio
 * indicate the path to this file in the path_to_configfile variable
 * run the snakemake command
 
-``
-
-`module load singularity
+`
+module load singularity
 
 path_to_configfile="<path/to/your_configfile.yaml>"
 path_to_pipeline="<path/to/single-cell-dna-seq>"
 
-snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Snakefile --configfile ${path_to_configfile}`
-``
+snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Snakefile --configfile ${path_to_configfile}
+`
 
 # Configuration
 ***
