@@ -14,4 +14,4 @@ Perform single-cell DNA-seq analysis from FastQ files to figures file for missio
 * Phylogeny (reconstruction of mutations events)
 
 
-![](https://missionbio.com/wp-content/uploads/2018/05/Mutations-1280x742.png)
+![](https://brcf.medicine.umich.edu/wp-content/uploads/2022/05/TapestriWorkflow.png =250x250)
