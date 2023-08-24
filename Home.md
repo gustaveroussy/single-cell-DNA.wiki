@@ -45,7 +45,7 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | sample | sample(s) to run | [sample_1,sample_2] | NA |
 | reference_genome_path | path of the reference genome | "/mnt/beegfs/pipelines/single-cell_dna/tapestri_database/v2/hg19/ucsc_hg19.fa" | "/mnt/beegfs/pipelines/single-cell_dna/tapestri_database/v2/hg19/ucsc_hg19.fa" |
 | reference_genome | reference genome release | "hg19" | "hg19" |
-| type_analysis | select your analysis dna or dna+protein" | "dna+protein | NA |
+| type_analysis | select your analysis dna or dna+protein" | "dna+protein" | NA |
 | panel_path | path of your panel of variants | "/your/path/to/panel/file/location" | NA |
 | panel_protein_path | path of the reference fasta for protein | "/mnt//beegfs/pipelines/single-cell_dna/tapestri_database/v2/panels/protein" | "/mnt//beegfs/pipelines/single-cell_dna/tapestri_database/v2/panels/protein" |
 
