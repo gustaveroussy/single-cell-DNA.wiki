@@ -51,7 +51,7 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | design_file | path to design file in order to create proper yaml file for aligment | "/your/path/to/panel/file/location"  | NA | NA |
 
 
-## 2.filtering: remove bad quality variants & preprocess your data
+## 2.filtering: filtering - remove bad quality variants & preprocess your data
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | filter_na | filtering Missing Value | True | False | True/False |
@@ -70,4 +70,18 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | vaf_hom |All homozygous calls (NGT = 2) with VAF < vaf_hom are converted to no calls (NGT = 3) | 95 | 95 | any integer |
 | min_mut_prct_cells | The minimum percent of the total cells in which the variant should be mutated,| 1 | 1 | any integer |
 | min_prct_cells | The minimum percent of total cells in which the variant should be present | 50 | 50 | any integer |
+
+## SNV: snv_norm_dimred
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| method_dimred | select dimension reduction for variants matrix between | pca | pca | fa,pca |
+| max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
+| clustering_method | clustering method to use for variants matrix | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+
+## CNV: cnv_norm_dimred
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
+| clustering_method | clustering method to use for reads matrix | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+
 
