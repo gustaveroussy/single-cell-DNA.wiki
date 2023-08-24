@@ -76,12 +76,12 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | --- | --- | --- | --- | --- |
 | method_dimred | select dimension reduction for variants matrix between | pca | pca | fa,pca |
 | max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
-| clustering_method | clustering method to use for variants matrix | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+| clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
 ## CNV: cnv_norm_dimred
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
-| clustering_method | clustering method to use for reads matrix | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+| clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
 
