@@ -71,22 +71,76 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | min_mut_prct_cells | The minimum percent of the total cells in which the variant should be mutated,| 1 | 1 | any integer |
 | min_prct_cells | The minimum percent of total cells in which the variant should be present | 50 | 50 | any integer |
 
-## SNV: snv_norm_dimred
+## 3.SNV: snv_norm_dimred
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | method_dimred | select dimension reduction for variants matrix between | pca | pca | fa,pca |
 | max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
 | clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
-## CNV: cnv_norm_dimred
+## 3.CNV: cnv_norm_dimred
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
 | clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
-## PROTEIN: prot_norm_dimred
+## 4.PROTEIN: prot_norm_dimred
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | normalization | normalization method to correct noise | DSB | CLR | CLR,DSB,asinh,NSP  |
 | clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
+## 5.ALL: all_norm_dimred
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| snv | SNV parameters to keep in order to combine multi-omics data | NA | NA | NA  |
+| cnv | CNV parameters to keep in order to combine multi-omics data | NA | NA | NA  |
+| prot | Protein parameters to keep in order to combine multi-omics data | NA | NA | NA  |
+| variants_of_interest | takes a list of variants of interest in order to label data | ["EIF6:20:33868702:T:C","TP53:17:7577559:G:T"] | NA |  | any list of variants gene_symbol:position:ref:alt |
+| chr_of_interest | list of chromsomes to focus on it |  ["5","17","7"] | NA | any list of number of chromosomes |
+
+### 5.1. all_norm_dimred - snv
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| method_dimred | reduction method to keep | pca | pca | fa,pca  |
+| dims | number of dimensions to keep| 6 | 6 | any integer  |
+| clustering_method | clustering method to keep | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+| res | resolution for clustering to keep | NA | NA | depend of the algorithm leiden and dbscan take float graph-community and hdbscan take integer |
+| predict_missing_value | boolean to predict missing value using KNN method | True | False | True/False |
+
+### 5.2. all_norm_dimred - cnv
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| method_dimred | reduction method to keep | pca | pca | pca  |
+| dims | number of dimensions to keep| 6 | 6 | any integer  |
+| clustering_method | clustering method to keep | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+| res | resolution for clustering to keep | NA | NA | depend of the algorithm leiden and dbscan take float graph-community and hdbscan take integer |
+
+### 5.3. all_norm_dimred - cnv
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| normalization | normalization method to keep | CLR | CLR | CLR,DSB,asinh,NSP |
+| method_dimred | reduction method to keep | pca | pca | fa,pca  |
+| dims | number of dimensions to keep| 6 | 6 | any integer  |
+| clustering_method | clustering method to keep | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
+| res | resolution for clustering to keep | NA | NA | depend of the algorithm leiden and dbscan take float graph-community and hdbscan take integer |
+
+## 6. phylogeny
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| phylogeny_method | list of method to use for mutations events reconstruction | ["COMPASS","infSCITE"] | NA | COMPASS,infSCITE,BiTSC2 |
+
+## 6.1 phylogeny - COMPASS
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| bool_cnv | add CNV in the reconstruction mutations events | 1 | 0 | 0,1 |
+
+# What's coming next ?
+***
+
+* infSCITE and BiTSC2 are not implemented yet but they will be added soon
+* Currently the version of mosaic used is 2.4.1, it will be updated to the 3.0.1
+
+# Questions
+***
+Don't hesitate to contact the bioinformatic plateform at bigr@gustaveroussy.fr or Remy.JELIN@gustaveroussy.fr if you have any questions/suggestion.
