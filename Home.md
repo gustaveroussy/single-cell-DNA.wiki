@@ -84,4 +84,9 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | max_dims | maximum dimensions for the dimension reduction | 6 | 6 | any integer |
 | clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
+## PROTEIN: prot_norm_dimred
+| name | description | example | default value | possible value |
+| --- | --- | --- | --- | --- |
+| normalization | normalization method to correct noise | DSB | CLR | CLR,DSB,asinh,NSP  |
+| clustering_method | clustering method to use | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 
