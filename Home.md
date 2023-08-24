@@ -60,7 +60,7 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | filtering_variants | multiple filter in order to remove bad quality variants & cells | NA | NA | NA |
 | max_vaf_percent | filter variants which mean VAF value is superior or equal | 95 | 95 | any integer |
 | whitelist | variants that must be keep (even if their quality is poor) | ["chr20:33868702:T/C"] | NA | NA |
-### 3. filtering: filtering_variants
+### 2.1. filtering: filtering_variants
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | min_dp | The minimum depth (DP) for the call to be considered | 10 | 10 | any integer |
