@@ -116,7 +116,7 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 | clustering_method | clustering method to keep | leiden | dbscan | graph-community,leiden,dbscan,hdbscan |
 | res | resolution for clustering to keep | NA | NA | depend of the algorithm leiden and dbscan take float graph-community and hdbscan take integer |
 
-### 5.3. all_norm_dimred - cnv
+### 5.3. all_norm_dimred - prot
 | name | description | example | default value | possible value |
 | --- | --- | --- | --- | --- |
 | normalization | normalization method to keep | CLR | CLR | CLR,DSB,asinh,NSP |
